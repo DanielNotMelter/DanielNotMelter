@@ -1,16 +1,45 @@
-## Hi there 👋
+class Daniel {
+  int age = 14;
+  String fullName = "daniel melter";
 
-<!--
-**DanielNotMelter/DanielNotMelter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  void eat() {
+    print("yum");
+  }
 
-Here are some ideas to get you started:
+  void sleep() {
+    print("ZZZZ");
+  }
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  void cry() {
+    print("whyyyyy");
+  }
+
+  void selfDoubt() {
+    print("i suck at this");
+  }
+
+  void succed() {
+    print("yessssssssssss!!");
+
+  void code() {
+    for(int i = 0; i > 100; i++) {
+      cry();
+      selfDoubt();
+      succed();
+      print("i am the one and only god, i am unstopable!");
+    }
+    cry();
+  }
+
+  void live() {
+    while (true) {
+      sleep();
+      eat();
+      code();
+      eat();
+    }
+
+    daniel() {
+      live();
+    }
+}
