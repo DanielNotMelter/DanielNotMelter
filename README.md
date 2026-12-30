@@ -1,3 +1,4 @@
+```dart
 class Daniel {
   int age = 14;
   String fullName = "daniel melter";
@@ -20,15 +21,16 @@ class Daniel {
 
   void succed() {
     print("yessssssssssss!!");
+  }
 
   void code() {
-    for(int i = 0; i > 100; i++) {
+    for (int i = 0; i < 100; i++) {
       cry();
       selfDoubt();
       succed();
-      print("i am the one and only god, i am unstopable!");
+      print("i am the one and only god. i am unstopable.");
+      cry();
     }
-    cry();
   }
 
   void live() {
@@ -38,8 +40,10 @@ class Daniel {
       code();
       eat();
     }
+  }
 
-    daniel() {
-      live();
-    }
+  Daniel() {
+    live();
+  }
 }
+```
